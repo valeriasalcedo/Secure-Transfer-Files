@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emisor Seguro - Sistema de Cifrado Híbrido</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <div>
+                    <h1>EMISOR SEGURO</h1>
+                    <p class="subtitle">Sistema de Cifrado Híbrido RSA + AES</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Sección de Login -->
+        <div id="authSection" class="auth-section">
+            <div class="card">
+                <h2 style="margin-bottom: 2rem; text-align: center;">Iniciar Sesión</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginUsername">Usuario</label>
+                        <input type="text" id="loginUsername" required placeholder="Ingresa tu usuario">
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Contraseña</label>
+                        <input type="password" id="loginPassword" required placeholder="Ingresa tu contraseña">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Entrar</button>
+                </form>
+                <div class="auth-toggle">
+                    ¿No tienes cuenta? <a id="showRegister">Regístrate</a>
+                </div>
+                <div id="authMessage" class="message"></div>
+            </div>
+        </div>
+
+        <!-- Sección de Registro -->
+        <div id="registerSection" class="auth-section" style="display: none;">
+            <div class="card">
+                <h2 style="margin-bottom: 2rem; text-align: center;">Crear Cuenta</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="registerUsername">Usuario</label>
+                        <input type="text" id="registerUsername" required placeholder="Elige un usuario">
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Contraseña</label>
+                        <input type="password" id="registerPassword" required placeholder="Crea una contraseña">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Registrarse</button>
+                </form>
+                <div class="auth-toggle">
+                    ¿Ya tienes cuenta? <a id="showLogin">Inicia sesión</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="uploadSection" class="upload-section">
+            <div class="user-info">
+                <div>
+                    <span>Conectado como: </span>
+                    <span class="user-name" id="currentUser"></span>
+                </div>
+                <button id="logoutBtn" class="btn btn-secondary">Cerrar Sesión</button>
+            </div>
+
+            <div class="card">
+                <div class="drop-zone" id="dropZone">
+                    <div class="drop-zone-icon"></div>
+                    <div class="drop-zone-text">Arrastra un archivo aquí</div>
+                    <div class="drop-zone-hint">o haz clic para seleccionar</div>
+                    <input type="file" id="fileInput" class="file-input">
+                </div>
+
+                <div id="fileInfo" class="file-info">
+                    <div class="file-name" id="fileName"></div>
+                    <div class="file-size" id="fileSize"></div>
+                </div>
+
+                <button id="sendBtn" class="btn btn-primary" style="margin-top: 2rem; display: none;">
+                    Cifrar y Enviar Archivo
+                </button>
+
+                <div id="encryptionProcess" class="encryption-process">
+                    <div class="process-step" id="step1">
+                        <div class="step-title">
+                            <span class="step-icon"></span>
+                            Cifrando archivo con AES-256
+                        </div>
+                    </div>
+                    <div class="process-step" id="step2">
+                        <div class="step-title">
+                            <span class="step-icon"></span>
+                            Cifrando llave simétrica con RSA
+                        </div>
+                    </div>
+                    <div class="process-step" id="step3">
+                        <div class="step-title">
+                            <span class="step-icon"></span>
+                            Enviando a servidor receptor
+                        </div>
+                    </div>
+                </div>
+
+                <div id="resultMessage" class="message"></div>
+            </div>
+        </div>
+
+        <footer>
+            <p> Todos los archivos son cifrados con cifrado híbrido RSA-2048 + AES-256</p>
+            <p style="margin-top: 0.5rem; opacity: 0.7;">Sistema de Transferencia Segura de Archivos</p>
+        </footer>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receptor Seguro - Sistema de Cifrado Híbrido</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <div>
+                    <h1>RECEPTOR SEGURO</h1>
+                    <p class="subtitle">Sistema de Descifrado Automático</p>
+                </div>
+            </div>
+        </header>
+
+        <div id="authSection" class="auth-section">
+            <div class="card">
+                <h2 style="margin-bottom: 2rem; text-align: center;">Iniciar Sesión</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="loginUsername">Usuario</label>
+                        <input type="text" id="loginUsername" required placeholder="Ingresa tu usuario">
+                    </div>
+                    <div class="form-group">
+                        <label for="loginPassword">Contraseña</label>
+                        <input type="password" id="loginPassword" required placeholder="Ingresa tu contraseña">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Entrar</button>
+                </form>
+                <div class="auth-toggle">
+                    ¿No tienes cuenta? <a id="showRegister">Regístrate</a>
+                </div>
+                <div id="authMessage" class="message"></div>
+            </div>
+        </div>
+
+        <div id="registerSection" class="auth-section" style="display: none;">
+            <div class="card">
+                <h2 style="margin-bottom: 2rem; text-align: center;">Crear Cuenta</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="registerUsername">Usuario</label>
+                        <input type="text" id="registerUsername" required placeholder="Elige un usuario">
+                    </div>
+                    <div class="form-group">
+                        <label for="registerPassword">Contraseña</label>
+                        <input type="password" id="registerPassword" required placeholder="Crea una contraseña">
+                    </div>
+                    <button type="submit" class="btn btn-primary">Registrarse</button>
+                </form>
+                <div class="auth-toggle">
+                    ¿Ya tienes cuenta? <a id="showLogin">Inicia sesión</a>
+                </div>
+            </div>
+        </div>
+
+        <div id="filesSection" class="files-section">
+            <div class="user-info">
+                <div>
+                    <span>Conectado como: </span>
+                    <span class="user-name" id="currentUser"></span>
+                </div>
+                <div class="ws-status">
+                    <span id="wsDot" class="ws-dot"></span>
+                    <span id="wsStatus">Conectando...</span>
+                </div>
+                <button id="logoutBtn" class="btn btn-secondary">Cerrar Sesión</button>
+            </div>
+
+            <div class="card">
+                <h2 style="margin-bottom: 2rem;">Archivos Recibidos</h2>
+                <div id="filesGrid" class="files-grid">
+                    <!-- Los archivos se cargarán aquí dinámicamente -->
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p> Todos los archivos son descifrados automáticamente con cifrado híbrido RSA-2048 + AES-256</p>
+            <p style="margin-top: 0.5rem; opacity: 0.7;">Sistema de Transferencia Segura de Archivos</p>
+        </footer>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>

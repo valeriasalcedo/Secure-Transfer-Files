@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1765253665684,
+    "originalName": "INFORME FINAL PASANTIAS (2).pdf",
+    "fileName": "1765253665684-INFORME FINAL PASANTIAS (2).pdf",
+    "size": 412121,
+    "sender": "admin",
+    "receivedAt": "2025-12-09T04:14:25.688Z",
+    "status": "descifrado"
+  },
+  {
+    "id": 1765365859981,
+    "originalName": "presentacion1.0 (1).pdf",
+    "fileName": "1765365859981-presentacion1.0 (1).pdf",
+    "size": 8457838,
+    "sender": "admin",
+    "receivedAt": "2025-12-10T11:24:19.985Z",
+    "status": "descifrado"
+  },
+  {
+    "id": 1765365870401,
+    "originalName": "Shell.efi",
+    "fileName": "1765365870401-Shell.efi",
+    "size": 352960,
+    "sender": "admin",
+    "receivedAt": "2025-12-10T11:24:30.403Z",
+    "status": "descifrado"
+  },
+  {
+    "id": 1765365940634,
+    "originalName": "Acta de nacimiento Valeria (1).pdf",
+    "fileName": "1765365940634-Acta de nacimiento Valeria (1).pdf",
+    "size": 1084866,
+    "sender": "admin",
+    "receivedAt": "2025-12-10T11:25:40.637Z",
+    "status": "descifrado"
+  }
+]
